@@ -2,7 +2,7 @@ This wiki documents how to install MOM6 on UChicago Research Computing Center (R
 
 ***
 
-1. Clone and download the full modules of MOM6, including FMS and SIS2
+**1. Clone and download the full modules of MOM6, including FMS and SIS2**
 
 * Create a fork from [NOAA-GFDL/MOM6-examples](https://github.com/NOAA-GFDL/MOM6-examples)
 
@@ -19,7 +19,7 @@ This wiki documents how to install MOM6 on UChicago Research Computing Center (R
 
 #
 
-2. Compile FMS
+**2. Compile FMS**
 
 * load the modules that would be used to compile, e.g. FORTRAN
 
@@ -62,7 +62,8 @@ This wiki documents how to install MOM6 on UChicago Research Computing Center (R
 
 #
 
-3. Compile MOM6 in ocean-only mode (without SIS2)
+**3. Compile MOM6 in ocean-only mode (without SIS2)**
+
 
      I'm using only the ocean component of MOM6 so I'll just post the related steps. For how to compile the SIS2 component please refer to the original [MOM6-examples/wiki/Getting-started](https://github.com/NOAA-GFDL/MOM6-examples/wiki/Getting-started). 
 
