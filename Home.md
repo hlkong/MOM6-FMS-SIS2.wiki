@@ -1,4 +1,5 @@
-This wiki documents how to install MOM6 on UChicago Research Computing Center (RCC)
+This wiki documents how to install MOM6 on UChicago Research Computing Center (RCC).
+
 ***
 
 1. Clone and download the full modules of MOM6, including FMS and SIS2
