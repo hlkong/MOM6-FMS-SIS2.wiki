@@ -48,7 +48,7 @@ This wiki documents how to install MOM6 on UChicago Research Computing Center (R
 
      The compiling command provided from [MOM6-examples/wiki/Getting-started](https://github.com/NOAA-GFDL/MOM6-examples/wiki/Getting-started) does not create the _env_ file needed for further compiling, so we need to manually create one:
 
-      vim MOM6/build/intel/env
+      vim build/intel/env
 
      and then depending on whether you are on midway1 or midway2, paste the code from above a) or b) into _env_. 
 
@@ -75,7 +75,7 @@ This wiki documents how to install MOM6 on UChicago Research Computing Center (R
 
 * If you have loaded the netcdf module with version later than netcdf-4.0.1, as shown above in a) or b), you will need to modify the _ncrc-intel.mk_ file
 
-      vim MOM6/src/mkmf/templates/ncrc-intel.mk
+      vim src/mkmf/templates/ncrc-intel.mk
 
      to change line 103 from 
 
