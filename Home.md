@@ -64,8 +64,7 @@ This wiki documents how to install MOM6 on UChicago Research Computing Center (R
 
 **3. Compile MOM6 in ocean-only mode (without SIS2)**
 
-
-     I'm using only the ocean component of MOM6 so I'll just post the related steps. For how to compile the SIS2 component please refer to the original [MOM6-examples/wiki/Getting-started](https://github.com/NOAA-GFDL/MOM6-examples/wiki/Getting-started). 
+   I'm using only the ocean component of MOM6 so I'll just post the related steps. For how to compile the SIS2 component please refer to the original [MOM6-examples/wiki/Getting-started](https://github.com/NOAA-GFDL/MOM6-examples/wiki/Getting-started). 
 
 * build MOM6 code
 
@@ -94,6 +93,8 @@ This wiki documents how to install MOM6 on UChicago Research Computing Center (R
 
      again, `LD=mpiifort FC=mpiifort CC=mpicc` needs to be added, compared to [MOM6-examples/wiki/Getting-started](https://github.com/NOAA-GFDL/MOM6-examples/wiki/Getting-started). 
 
-     If the above steps were executed successfully, you should be able to fine the the ocean executable: `build/intel/ocean_only/repro/MOM6`. Congratulations!
+# 
+
+Were the above steps executed successfully, you should be able to fine the the ocean executable: `build/intel/ocean_only/repro/MOM6`. Congratulations!
 
 
