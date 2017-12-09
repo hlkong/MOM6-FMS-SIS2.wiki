@@ -66,7 +66,7 @@ This wiki documents how to install MOM6 on UChicago Research Computing Center (R
 
    I'm using only the ocean component of MOM6 so I'll just post the related steps. For how to compile the SIS2 component please refer to the original [MOM6-examples/wiki/Getting-started](https://github.com/NOAA-GFDL/MOM6-examples/wiki/Getting-started). 
 
-* build MOM6 code
+* create _Makefile_ for MOM6 ocean component
 
       mkdir -p build/intel/ocean_only/repro/
       (cd build/intel/ocean_only/repro/; rm -f path_names; \
@@ -87,7 +87,7 @@ This wiki documents how to install MOM6 on UChicago Research Computing Center (R
 
      This is because starting netcdf-4.0.1, the _-lnetcdff_ has been split from _-lnetcdf_, so if later version were used we need to add both components in order for MOM6 to compile correctly. But (speculatively) when this part of code was written by MOM6 developers, netcdf-4.0.1 was the most updated version, so for all previous netcdf versions only the _-lnetcdf_ component needs to be added. : P
 
-* compile MOM6 component
+* compile MOM6 ocean component
 
       (cd build/intel/ocean_only/repro/; source ../../env; make NETCDF=3 REPRO=1 LD=mpiifort FC=mpiifort CC=mpicc MOM6 -j)
 
