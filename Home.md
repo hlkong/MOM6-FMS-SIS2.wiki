@@ -8,7 +8,7 @@ This wiki documents how to install MOM6 on UChicago Research Computing Center (R
 
 * Download MOM6
 
-      git clone --recursive https://github.com/your_GitHub_user_name/MOM6-examples.git local_name_of_MOM6
+      git clone --recursive https://github.com/hlkong/MOM6-examples.git local_name_of_MOM6
 
      where _local_name_of_MOM6_ is just whatever you want to call your local copy of MOM6. I'll just name it MOM6, to be concise, in the following text. 
 
