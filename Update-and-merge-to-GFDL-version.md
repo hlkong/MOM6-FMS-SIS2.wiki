@@ -22,6 +22,10 @@ If compiling failed after following the above steps: try
     git submodule init
     git submodule update
 
+Now update changes in local branch to remote branch on GitHub:
+
+    git push https://github.com/hlkong/MOM6.git branch_name_on_GitHub
+
 
 # 
 
