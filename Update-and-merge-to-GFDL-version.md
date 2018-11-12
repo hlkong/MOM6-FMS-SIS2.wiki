@@ -17,7 +17,7 @@ If we need a submodule update (new commits), do also the following
 
     git submodule update
 
-* if compiling failed after following the above steps: try
+If compiling failed after following the above steps: try
 
     git submodule init
     git submodule update
