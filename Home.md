@@ -77,15 +77,19 @@ This wiki documents how to install MOM6 on UChicago Research Computing Center (R
 
       vim src/mkmf/templates/ncrc-intel.mk
 
-     to change line 103 from 
-
-      LIBS += -lnetcdf
-
-     to the same as line 101:
+     to add the following line 
 
       LIBS += -lnetcdff -lnetcdf -lhdf5_hl -lhdf5 -lz
 
-     This is because starting netcdf-4.0.1, the _-lnetcdff_ has been split from _-lnetcdf_, so if later version were used we need to add both components in order for MOM6 to compile correctly. But (speculatively) when this part of code was written by MOM6 developers, netcdf-4.0.1 was the most updated version, so for all previous netcdf versions only the _-lnetcdf_ component needs to be added. : P
+     below line 173. Or, more generally, if the line number 173 changes in future versions of MOM6, just find the following code and add the above line afterwards
+
+      ifeq ($(NETCDF),3)
+        # add the use_LARGEFILE cppdef
+        ifneq ($(findstring -Duse_netCDF,$(CPPDEFS)),)
+          CPPDEFS += -Duse_LARGEFILE
+        endif
+      endif
+
 
 * compile MOM6 ocean component
 
