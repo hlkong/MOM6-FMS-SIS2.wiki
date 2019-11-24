@@ -12,7 +12,9 @@ This wiki documents how to install MOM6 on UChicago Research Computing Center (R
 
      where _local_name_of_MOM6_ is just whatever you want to call your local copy of MOM6. I'll just name it MOM6, to be concise, in the following text. 
 
-* It's now suggested that you directly download from [NOAA-GFDL/MOM6-examples](https://github.com/NOAA-GFDL/MOM6-examples), because it seems that my fork has outdated as of 11/24/2019. 
+* It's now suggested that you directly download from [NOAA-GFDL/MOM6-examples](https://github.com/NOAA-GFDL/MOM6-examples), because it seems that my fork has outdated as of 11/24/2019. In this case, simply use the following command, instead of the above one:
+
+      git clone --recursive https://github.com/NOAA-GFDL/MOM6-examples.git local_name_of_MOM6
 
 * make _build_ directory under MOM6
 
