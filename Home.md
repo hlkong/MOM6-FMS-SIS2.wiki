@@ -6,11 +6,13 @@ This wiki documents how to install MOM6 on UChicago Research Computing Center (R
 
 * Create a fork from [NOAA-GFDL/MOM6-examples](https://github.com/NOAA-GFDL/MOM6-examples)
 
-* Download MOM6
+* Download MOM6 - *read the following bullet point for more updated instruction!*
 
       git clone --recursive https://github.com/hlkong/MOM6-examples.git local_name_of_MOM6
 
      where _local_name_of_MOM6_ is just whatever you want to call your local copy of MOM6. I'll just name it MOM6, to be concise, in the following text. 
+
+* It's now suggested that you directly download from [NOAA-GFDL/MOM6-examples](https://github.com/NOAA-GFDL/MOM6-examples), because it seems that my fork has outdated as of 11/24/2019. 
 
 * make _build_ directory under MOM6
 
@@ -81,7 +83,7 @@ This wiki documents how to install MOM6 on UChicago Research Computing Center (R
 
       LIBS += -lnetcdff -lnetcdf -lhdf5_hl -lhdf5 -lz
 
-     below line 173. Or, more generally, if the line number 173 changes in future versions of MOM6, just find the following code and add the above line afterwards
+     below the following block of code
 
       ifeq ($(NETCDF),3)
         # add the use_LARGEFILE cppdef
